@@ -1,0 +1,122 @@
+# Overview
+This page has a list of all of the commands, what they do, and what their arguments are.
+
+## Math Commands
+
+***
+
+`/utils calculate (expression)`
+Evaluates the expression using [exp4j](https://github.com/fasseg/exp4j) and returns the result.
+
+Variables supported:
+* `s = 64` (stack)
+* `S = 1728` (shulker)
+
+***
+
+`/utils coinflip`
+Returns 'Heads!' or 'Tails!' at 50/50 odds.
+
+***
+
+`/utils mynethercoords`
+Divides your current coordinates by 8 (to convert them to the nether location) and returns them.
+
+***
+
+`/utils myoverworldcoords`
+Multiplies your current coordinates by 8 (to convert them to the overworld location) and returns them.
+
+***
+
+`/utils randomdecimal (min) (max) (places)`
+Generates a random float between the min and max values. Automatically rounds to two decimal places if no places value is specified.
+
+***
+
+`/utils randomnumber (min) (max)`
+Generates a random integer between the min and max values.
+
+***
+
+## Information Commands
+
+***
+
+`/utils enchantinfo (enchantment)`
+Returns the following information about the specified enchantment.
+* Applicable items
+* Max Level
+* Description
+* Conflicts (Mending & Infinity)
+
+***
+
+`/utils expinfo`
+Returns information about your experience level.
+
+***
+
+`/utils inventory info`
+Lists all items in your inventory by quantity (descending).
+
+***
+
+## Utility Commands
+
+***
+
+`/utils afkoptimize`
+Mutes sound and reduces FPS to 10 for afking at farms. Reverts to your original settings by running it again.
+
+***
+
+`/utils breadcrumbs`
+Toggles the creation of a particle trail behind you that can help you find the way back.
+
+***
+
+`/utils coordinateoverlay`
+Toggles a coordinate display above your hotbar.
+
+***
+
+`/utils diamondfinder (distance)`
+Returns coordinates of diamond ore within the set distance.
+
+***
+
+`/utils nightvision`
+Toggles the nightvision effect clientside, allowing you to see in the dark.
+
+***
+
+## Automation Commands
+
+***
+
+`/utils autofish`
+Toggles an autofishing feature that begins after you cast into water.
+
+***
+
+`/utils autotool`
+Toggles a feature that automatically switches to the best tool in your hotbar when you start breaking a block.
+
+***
+
+`/utils mobgrinder`
+Toggles automatic attacking on mobs that you are looking at (respecting the attack cooldown)
+
+***
+
+## Misc Commands
+
+***
+Currently `/utils help` and `/utils preferences` exist
+
+Help lists this information
+
+Preferences changes the way command output displays in chat
+
+Both of these commands have plans to be discontinued so I have not gone into detail on them here.
