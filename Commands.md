@@ -1,64 +1,27 @@
 # Overview
 This page has a list of all of the commands, what they do, and what their arguments are.
 
-## Math Commands
+## Automation Commands
 
 ***
 
-`/utils calculate (expression)`
-Evaluates the expression using [exp4j](https://github.com/fasseg/exp4j) and returns the result.
-
-Variables supported:
-* `s = 64` (stack)
-* `S = 1728` (shulker)
+`/utils autoattack`
+Toggles automatic attacking on mobs that you are looking at (respecting the attack cooldown).
 
 ***
 
-`/utils coinflip`
-Returns 'Heads!' or 'Tails!' at 50/50 odds.
+`/utils autofish`
+Toggles an autofishing feature that begins after you cast into water.
 
 ***
 
-`/utils mynethercoords`
-Divides your current coordinates by 8 (to convert them to the nether location) and returns them.
+`/utils autotool`
+Toggles a feature that automatically switches to the best tool in your hotbar when you start breaking a block.
 
 ***
 
-`/utils myoverworldcoords`
-Multiplies your current coordinates by 8 (to convert them to the overworld location) and returns them.
-
-***
-
-`/utils randomdecimal (min) (max) (places)`
-Generates a random float between the min and max values. Automatically rounds to two decimal places if no places value is specified.
-
-***
-
-`/utils randomnumber (min) (max)`
-Generates a random integer between the min and max values.
-
-***
-
-## Information Commands
-
-***
-
-`/utils enchantinfo (enchantment)`
-Returns the following information about the specified enchantment.
-* Applicable items
-* Max Level
-* Description
-* Conflicts (Mending & Infinity)
-
-***
-
-`/utils expinfo`
-Returns information about your experience level.
-
-***
-
-`/utils inventory info`
-Lists all items in your inventory by quantity (descending).
+`/utils fastplace`
+Toggles fast block placing when holding down right click (once per tick).
 
 ***
 
@@ -92,29 +55,85 @@ Toggles the nightvision effect clientside, allowing you to see in the dark.
 ***
 
 `/utils nofog`
-Toggles Minecraft fog effects
-
-## Automation Commands
+Toggles Minecraft fog effects.
 
 ***
 
-`/utils autofish`
-Toggles an autofishing feature that begins after you cast into water.
+## Information Commands
 
 ***
 
-`/utils autotool`
-Toggles a feature that automatically switches to the best tool in your hotbar when you start breaking a block.
+`/utils enchantinfo (enchantment)`
+Returns the following information about the specified enchantment.
+* Applicable items
+* Max Level
+* Description
+* Conflicts (Mending & Infinity)
 
 ***
 
-`/utils mobgrinder`
-Toggles automatic attacking on mobs that you are looking at (respecting the attack cooldown)
+`/utils expinfo`
+Returns information about your experience level.
+
+***
+
+`/utils inventory info`
+Lists all items in your inventory by quantity (descending).
+
+***
+
+## Fun Commands
+
+***
+
+`/utils coinflip`
+Returns 'Heads!' or 'Tails!' at 50/50 odds.
+
+***
+
+`/utils jukebox (disc)`
+Plays the specified disc. Running `/utils jukebox stop` will stop the playback.
+
+***
+
+## Math Commands
+
+***
+
+`/utils calculate (expression)`
+Evaluates the expression using [exp4j](https://github.com/fasseg/exp4j) and returns the result.
+
+Variables supported:
+* `s = 64` (stack)
+* `S = 1728` (shulker)
+
+***
+
+`/utils mynethercoords`
+Divides your current coordinates by 8 (to convert them to the nether location) and returns them.
+
+***
+
+`/utils myoverworldcoords`
+Multiplies your current coordinates by 8 (to convert them to the overworld location) and returns them.
+
+***
+
+`/utils randomdecimal (min) (max) (places)`
+Generates a random float between the min and max values. Automatically rounds to two decimal places if no places value is specified.
+
+***
+
+`/utils randomnumber (min) (max)`
+Generates a random integer between the min and max values.
 
 ***
 
 ## Misc Commands
 
 ***
+
 `/utils help`
-Links to this page
+Links to this page.
+
+***
