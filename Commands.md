@@ -91,6 +91,9 @@ Toggles the nightvision effect clientside, allowing you to see in the dark.
 
 ***
 
+`/utils nofog`
+Toggles Minecraft fog effects
+
 ## Automation Commands
 
 ***
@@ -113,10 +116,5 @@ Toggles automatic attacking on mobs that you are looking at (respecting the atta
 ## Misc Commands
 
 ***
-Currently `/utils help` and `/utils preferences` exist
-
-Help lists this information
-
-Preferences changes the way command output displays in chat
-
-Both of these commands have plans to be discontinued so I have not gone into detail on them here.
+`/utils help`
+Links to this page
