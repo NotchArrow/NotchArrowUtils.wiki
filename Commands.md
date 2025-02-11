@@ -15,6 +15,16 @@ Toggles an autofishing feature that begins after you cast into water.
 
 ***
 
+`/utils autoreplant`
+Toggles replanting by right clicking a crop while holding the seeds.
+
+***
+
+`/utils autosprint`
+Toggles automatic sprinting when you move forward.
+
+***
+
 `/utils autotool`
 Toggles a feature that automatically switches to the best tool in your hotbar when you start breaking a block.
 
