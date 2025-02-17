@@ -92,6 +92,10 @@ Lists all items in your inventory by quantity (descending).
 
 ***
 
+`/utils jobblocks`
+Lists all of the villager profession blocks and their matching job.
+***
+
 ## Fun Commands
 
 ***
