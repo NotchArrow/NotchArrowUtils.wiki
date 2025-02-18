@@ -1,3 +1,4 @@
 # Overview
-This is the homepage for the wiki of this mod.
-[List of Commands](https://github.com/NotchArrow/notcharrowutils/wiki/Commands)
+A list of features is available in the [Wiki](https://github.com/NotchArrow/notcharrowutils/wiki/Commands).
+
+Mod download is available on [Modrinth](https://modrinth.com/mod/notcharrowutils).
