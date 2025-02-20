@@ -54,11 +54,6 @@ Toggles a coordinate display above your hotbar.
 
 ***
 
-`/utils diamondfinder (distance)`
-Returns coordinates of diamond ore within the set distance.
-
-***
-
 `/utils nightvision`
 Toggles the nightvision effect clientside, allowing you to see in the dark.
 
@@ -94,6 +89,11 @@ Lists all items in your inventory by quantity (descending).
 
 `/utils jobblocks`
 Lists all of the villager profession blocks and their matching job.
+***
+
+`/utils pickupnotifier`
+Toggles notifications for item pickups and drops.
+
 ***
 
 ## Fun Commands
