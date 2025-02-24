@@ -68,6 +68,11 @@ Toggles Minecraft fog effects.
 
 ***
 
+`/utils clock`
+Displays current ingame day and time in a 24-hour clock format.
+
+***
+
 `/utils enchantinfo (enchantment)`
 Returns the following information about the specified enchantment.
 * Applicable items
