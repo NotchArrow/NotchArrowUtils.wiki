@@ -49,6 +49,10 @@ Toggles the creation of a particle trail behind you that can help you find the w
 
 ***
 
+`/utils cameralock` - Locks/Unlocks the camera position. Useful for afking and `/utils travelangle (x) (z)`.
+
+***
+
 `/utils coordinateoverlay`
 Toggles a coordinate display above your hotbar.
 
@@ -145,6 +149,10 @@ Generates a random float between the min and max values. Automatically rounds to
 
 `/utils randomnumber (min) (max)`
 Generates a random integer between the min and max values.
+
+***
+
+`/utils travelangle (x) (z)` - Calculates the optimal angle to travel at to reach the specified coordinates and sets the camera position accordingly.
 
 ***
 
