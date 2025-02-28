@@ -50,4 +50,4 @@ This page has a list of all of the commands, what they do, and what their argume
 
 ## Misc Commands
 ***
-- `/utils help` - Links to this page.
+- `/utils help` - Links to the [Wiki](https://github.com/NotchArrow/notcharrowutils/wiki/Commands).
