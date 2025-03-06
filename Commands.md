@@ -18,6 +18,7 @@ This page has a list of all of the commands, what they do, and what their argume
 - `/utils coordinateoverlay` - Toggles a coordinate display above your hotbar.
 - `/utils nightvision` - Toggles the nightvision effect clientside, allowing you to see in the dark.
 - `/utils nofog` - Toggles Minecraft fog effects.
+- `/utils stormpause` - Pauses singleplayer Minecraft when it starts storming to preserve storm duration.
 
 ## Information Commands
 ***
@@ -42,6 +43,8 @@ This page has a list of all of the commands, what they do, and what their argume
 - `/utils calculate (expression)` - Evaluates the expression using [exp4j](https://github.com/fasseg/exp4j) and returns the result. Variables supported:
   - `s = 64` (stack)
   - `S = 1,728` (shulker)
+  - `ans = previous result` (answer)
+  - Not enough? ModMenu supports adding up to five custom variables or you can request new ones!
 - `/utils mynethercoords` - Divides your current coordinates by 8 (to convert them to the nether location) and returns them.
 - `/utils myoverworldcoords` - Multiplies your current coordinates by 8 (to convert them to the overworld location) and returns them.
 - `/utils randomdecimal (min) (max) (places)` - Generates a random float between the min and max values. Automatically rounds to two decimal places if no places value is specified.
