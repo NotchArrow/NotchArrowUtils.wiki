@@ -45,6 +45,7 @@ This page has a list of all of the commands, what they do, and what their argume
   - `S = 1,728` (shulker)
   - `ans = previous result` (answer)
   - Not enough? ModMenu supports adding up to five custom variables or you can request new ones!
+- `/utils calculatorvariables` - Lists all built-in and custom variables that are usable in the calculator.
 - `/utils mynethercoords` - Divides your current coordinates by 8 (to convert them to the nether location) and returns them.
 - `/utils myoverworldcoords` - Multiplies your current coordinates by 8 (to convert them to the overworld location) and returns them.
 - `/utils randomdecimal (min) (max) (places)` - Generates a random float between the min and max values. Automatically rounds to two decimal places if no places value is specified.
