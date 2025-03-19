@@ -5,9 +5,11 @@ This page has a list of all of the commands, what they do, and what their argume
 ***
 - `/utils autoattack` - Toggles automatic attacking on mobs that you are looking at (respecting the attack cooldown).
 - `/utils autofish` - Toggles an autofishing feature that begins after you cast into water.
+- `/utils autorefill` - Toggles automatic hotbar refilling when running out of an item.
 - `/utils autoreplant` - Toggles replanting by right clicking a crop while holding the seeds.
+- `/utils autorocket` - Toggles an autonomous system for using firework rockets with an elytra.
 - `/utils autosprint` - Toggles automatic sprinting when you move forward.
-- `/utils autotool` - Toggles a feature that automatically switches to the best tool in your hotbar when you start breaking a block.
+- `/utils autotool` - Toggles a feature that automatically switches to the best tool when you start breaking a block.
 - `/utils fastplace` - Toggles fast block placing when holding down right click (once per tick).
 
 ## Utility Commands
@@ -16,6 +18,7 @@ This page has a list of all of the commands, what they do, and what their argume
 - `/utils breadcrumbs` - Toggles the creation of a particle trail behind you that can help you find the way back.
 - `/utils cameralock` - Locks/Unlocks the camera position. Useful for afking and `/utils travelangle (x) (z)`.
 - `/utils coordinateoverlay` - Toggles a coordinate display above your hotbar.
+- `/utils deathlocation` - Displays your latest death location in the world.
 - `/utils nightvision` - Toggles the nightvision effect clientside, allowing you to see in the dark.
 - `/utils nofog` - Toggles Minecraft fog effects.
 - `/utils stormpause` - Pauses singleplayer Minecraft when it starts storming to preserve storm duration.
@@ -32,6 +35,7 @@ This page has a list of all of the commands, what they do, and what their argume
 - `/utils inventory info` - Lists all items in your inventory by quantity (descending).
 - `/utils jobblocks` - Lists all of the villager profession blocks and their matching job.
 - `/utils pickupnotifier` - Toggles notifications for item pickups and drops.
+- `/utils statistics` - Toggles session statistics displayed on the pause menu (currently only in Singleplayer).
 
 ## Fun Commands
 ***
