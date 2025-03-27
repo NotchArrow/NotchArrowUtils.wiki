@@ -1,61 +1,73 @@
-# Overview
-This page has a list of all of the commands, what they do, and what their arguments are.
+# 📚 Overview
+This page lists all available commands, including their functions and arguments. Commands are grouped into categories for easy navigation.
 
-## Automation Commands
-***
-- `/utils autoattack` - Toggles automatic attacking on mobs that you are looking at (respecting the attack cooldown).
-- `/utils autofish` - Toggles an autofishing feature that begins after you cast into water.
-- `/utils autorefill` - Toggles automatic hotbar refilling when running out of an item.
-- `/utils autoreplant` - Toggles replanting by right clicking a crop while holding the seeds.
-- `/utils autorocket` - Toggles an autonomous system for using firework rockets with an elytra.
-- `/utils autosprint` - Toggles automatic sprinting when you move forward.
-- `/utils autotool` - Toggles a feature that automatically switches to the best tool when you start breaking a block.
-- `/utils fastplace` - Toggles fast block placing when holding down right click (once per tick).
+---
 
-## Utility Commands
-***
-- `/utils afkoptimize` - Mutes sound and reduces FPS to 10 for afking at farms. Reverts to your original settings by running it again.
-- `/utils breadcrumbs` - Toggles the creation of a particle trail behind you that can help you find the way back.
-- `/utils cameralock` - Locks/Unlocks the camera position. Useful for afking and `/utils travelangle (x) (z)`.
-- `/utils coordinateoverlay` - Toggles a coordinate display above your hotbar.
-- `/utils deathlocation` - Displays your latest death location in the world.
-- `/utils nightvision` - Toggles the nightvision effect clientside, allowing you to see in the dark.
-- `/utils nofog` - Toggles Minecraft fog effects.
-- `/utils stormpause` - Pauses singleplayer Minecraft when it starts storming to preserve storm duration.
+## ⚡️ Automation Commands
+| Command                  | Description                                                                 |
+|--------------------------|-----------------------------------------------------------------------------|
+| `/utils autoattack`       | Toggles automatic attacking on mobs you are looking at.                    |
+| `/utils autofish`         | Starts autofishing after casting into water.                              |
+| `/utils autorefill`       | Refills the hotbar when running out of an item.                            |
+| `/utils autoreplant`      | Automatically replants crops when right-clicking with seeds.               |
+| `/utils autorocket`       | Uses firework rockets with elytra automatically.                          |
+| `/utils autosprint`       | Enables sprinting when moving forward.                                     |
+| `/utils autotool`         | Switches to the best tool when breaking a block.                           |
+| `/utils fastplace`        | Enables fast block placing (1 per tick).                                   |
 
-## Information Commands
-***
-- `/utils clock` - Displays current ingame day and time in a 24-hour clock format.
-- `/utils enchantinfo (enchantment)` - Returns the following information about the specified enchantment.
-  - Applicable items
-  - Max Level
-  - Description
-  - Conflicts (Ex: Mending & Infinity)
-- `/utils expinfo` - Returns information about your experience level.
-- `/utils inventory info` - Lists all items in your inventory by quantity (descending).
-- `/utils jobblocks` - Lists all of the villager profession blocks and their matching job.
-- `/utils pickupnotifier` - Toggles notifications for item pickups and drops.
-- `/utils statistics` - Toggles session statistics displayed on the pause menu (currently only in Singleplayer).
+---
 
-## Fun Commands
-***
-- `/utils coinflip` - Returns 'Heads!' or 'Tails!' at 50/50 odds.
-- `/utils jukebox (disc)` - Plays the specified disc. Running `/utils jukebox stop` will stop the playback.
+## 🛠️ Utility Commands
+| Command                  | Description                                                                 |
+|--------------------------|-----------------------------------------------------------------------------|
+| `/utils afkoptimize`      | Mutes sound & reduces FPS for AFK farming.                                 |
+| `/utils breadcrumbs`      | Leaves a particle trail to help you find your way back.                    |
+| `/utils cameralock`       | Locks/unlocks camera position, useful with `/utils travelangle`.            |
+| `/utils coordinateoverlay`| Displays coordinates above the hotbar.                                     |
+| `/utils deathlocation`    | Shows your most recent death location.                                      |
+| `/utils nightvision`      | Enables client-side night vision.                                           |
+| `/utils nofog`            | Disables fog effects.                                                       |
+| `/utils stormpause`       | Pauses singleplayer when it starts storming.                                |
 
-## Math Commands
-***
-- `/utils calculate (expression)` - Evaluates the expression using [exp4j](https://github.com/fasseg/exp4j) and returns the result. Variables supported:
-  - `s = 64` (stack)
-  - `S = 1,728` (shulker)
-  - `ans = previous result` (answer)
-  - Not enough? ModMenu supports adding up to five custom variables or you can request new ones!
-- `/utils calculatorvariables` - Lists all built-in and custom variables that are usable in the calculator.
-- `/utils mynethercoords` - Divides your current coordinates by 8 (to convert them to the nether location) and returns them.
-- `/utils myoverworldcoords` - Multiplies your current coordinates by 8 (to convert them to the overworld location) and returns them.
-- `/utils randomdecimal (min) (max) (places)` - Generates a random float between the min and max values. Automatically rounds to two decimal places if no places value is specified.
-- `/utils randomnumber (min) (max)` - Generates a random integer between the min and max values.
-- `/utils travelangle (x) (z)` - Calculates the optimal angle to travel at to reach the specified coordinates and sets the camera position accordingly.
+---
 
-## Misc Commands
-***
-- `/utils help` - Links to the [Wiki](https://github.com/NotchArrow/notcharrowutils/wiki/Commands).
+## 📊 Information Commands
+| Command                  | Description                                                                 |
+|--------------------------|-----------------------------------------------------------------------------|
+| `/utils clock`            | Shows current in-game day & time in 24-hour format.                        |
+| `/utils enchantinfo (enchantment)` | Provides detailed information about the specified enchantment.  |
+| `/utils expinfo`          | Displays experience level information.                                     |
+| `/utils inventory info`   | Lists items in your inventory by quantity (descending).                     |
+| `/utils jobblocks`        | Lists all villager profession blocks and their matching jobs.              |
+| `/utils pickupnotifier`   | Toggles notifications for item pickups and drops.                          |
+| `/utils statistics`       | Displays session stats in the pause menu (Singleplayer only).               |
+
+---
+
+## 🎲 Fun Commands
+| Command                  | Description                                                                 |
+|--------------------------|-----------------------------------------------------------------------------|
+| `/utils coinflip`         | Returns `Heads!` or `Tails!` at 50/50 odds.                                 |
+| `/utils jukebox (disc)`   | Plays the specified disc. Use `/utils jukebox stop` to stop playback.       |
+
+---
+
+## ➗ Math Commands
+| Command                  | Description                                                                 |
+|--------------------------|-----------------------------------------------------------------------------|
+| `/utils calculate (expression)` | Evaluates a math expression using [exp4j](https://github.com/fasseg/exp4j). |
+| `/utils calculatorvariables` | Lists built-in and custom calculator variables.                          |
+| `/utils mynethercoords`   | Converts Overworld coordinates to Nether by dividing by 8.                   |
+| `/utils myoverworldcoords`| Converts Nether coordinates to Overworld by multiplying by 8.              |
+| `/utils randomdecimal (min) (max) (places)` | Generates a random float within range.                    |
+| `/utils randomnumber (min) (max)` | Generates a random integer within range.                    |
+| `/utils travelangle (x) (z)` | Calculates optimal travel angle and adjusts camera.                      |
+
+---
+
+## 🔗 Misc Commands
+| Command                  | Description                                                                 |
+|--------------------------|-----------------------------------------------------------------------------|
+| `/utils help`             | Links to the [Wiki](https://github.com/NotchArrow/notcharrowutils/wiki/Commands). |
+
+---
