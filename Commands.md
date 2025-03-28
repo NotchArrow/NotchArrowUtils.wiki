@@ -71,3 +71,10 @@ This page lists all available commands, including their functions and arguments.
 | `/utils help`             | Links to the [Wiki](https://github.com/NotchArrow/notcharrowutils/wiki/Commands). |
 
 ---
+
+## 📜 Features Without Commands
+| Feature | Description | Type |
+|---------|-------------|-------|
+|🔎 Zoom  | Zooms in the camera. | Keybind |
+
+---
