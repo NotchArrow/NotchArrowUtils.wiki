@@ -49,6 +49,8 @@ This page lists all available commands, including their functions and arguments.
 |--------------------------|-----------------------------------------------------------------------------|
 | `/utils coinflip`         | Returns `Heads!` or `Tails!` at 50/50 odds.                                 |
 | `/utils jukebox (disc)`   | Plays the specified disc. Use `/utils jukebox stop` to stop playback.       |
+| `/utils projectiletrails`   | Toggles particle trails following projectiles.       |
+| `/utils smoothcamera`   | Toggles smooth camera movements, like using a spyglass or zooming.       |
 
 ---
 
