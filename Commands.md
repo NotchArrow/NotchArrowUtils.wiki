@@ -70,7 +70,7 @@ This page lists all available commands, including their functions and arguments.
 ## 🔗 Misc Commands
 | Command                  | Description                                                                 |
 |--------------------------|-----------------------------------------------------------------------------|
-| `/utils help`             | Links to the [Wiki](https://github.com/NotchArrow/notcharrowutils/wiki/Commands). |
+| `/utils help`             | Links to [Modrinth](https://modrinth.com/mod/notcharrowutils). |
 
 ---
 
