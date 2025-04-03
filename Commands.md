@@ -7,6 +7,7 @@ This page lists all available commands, including their functions and arguments.
 | Command                  | Description                                                                 |
 |--------------------------|-----------------------------------------------------------------------------|
 | `/utils autoattack`       | Toggles automatic attacking on mobs you are looking at.                    |
+| `/utils autochestplate`   | Toggles automatic chestplate equipping when taking damage (swaps with elytra).|
 | `/utils autofish`         | Starts autofishing after casting into water.                              |
 | `/utils autorefill`       | Refills the hotbar when running out of an item.                            |
 | `/utils autoreplant`      | Automatically replants crops when right-clicking with seeds.               |
@@ -77,6 +78,7 @@ This page lists all available commands, including their functions and arguments.
 ## 📜 Features Without Commands
 | Feature | Description | Type |
 |---------|-------------|-------|
+|🪽 Elytra/Chestplate Equip | Equips your Elytra/Chestplate. | Keybind |
 |🔎 Zoom  | Zooms in the camera. | Keybind |
 
 ---
