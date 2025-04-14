@@ -78,7 +78,7 @@ This page lists all available commands, including their functions and arguments.
 ## 📜 Features Without Commands
 | Feature | Description | Type |
 |---------|-------------|-------|
-|🔄️ Hotbar Cycling | Changes the active row of the inventory | Keybind(s) |
+|🔄️ Hotbar Cycling | Changes the active row of the inventory. | Keybind(s) |
 |🔎 Zoom  | Zooms in the camera. | Keybind |
 
 ---
