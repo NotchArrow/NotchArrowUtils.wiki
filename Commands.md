@@ -28,6 +28,7 @@ This page lists all available commands, including their functions and arguments.
 | `/utils deathlocation`    | Shows your most recent death location.                                      |
 | `/utils nightvision`      | Enables client-side night vision.                                           |
 | `/utils nofog`            | Disables fog effects.                                                       |
+| `/utils notes`            | Opens a Book & Quill GUI for storing notes.                                 |
 | `/utils stormpause`       | Pauses singleplayer when it starts storming.                                |
 
 ---
@@ -49,6 +50,7 @@ This page lists all available commands, including their functions and arguments.
 | Command                  | Description                                                                 |
 |--------------------------|-----------------------------------------------------------------------------|
 | `/utils coinflip`         | Returns `Heads!` or `Tails!` at 50/50 odds.                                 |
+| `/utils constantmusic`    | Removes the pauses between Minecraft music.                                 |
 | `/utils jukebox (disc)`   | Plays the specified disc. Use `/utils jukebox stop` to stop playback.       |
 | `/utils projectiletrails`   | Toggles particle trails following projectiles.       |
 | `/utils smoothcamera`   | Toggles smooth camera movements, like using a spyglass or zooming.       |
@@ -79,6 +81,7 @@ This page lists all available commands, including their functions and arguments.
 | Feature | Description | Type |
 |---------|-------------|-------|
 |🔄️ Hotbar Cycling | Changes the active row of the inventory. | Keybind(s) |
+|🥈 Secondary Hotbar Keybinds | A second set of hotkeys for the hotbar. | Keybind(s) |
 |🔎 Zoom  | Zooms in the camera. | Keybind |
 
 ---
