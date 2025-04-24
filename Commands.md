@@ -37,6 +37,7 @@ This page lists all available commands, including their functions and arguments.
 | Command                  | Description                                                                 |
 |--------------------------|-----------------------------------------------------------------------------|
 | `/utils clock`            | Shows current in-game day & time in 24-hour format.                        |
+| `/utils durabilitywarnings` | Toggles tool/armor durability warnings.                                  |
 | `/utils enchantinfo (enchantment)` | Provides detailed information about the specified enchantment.  |
 | `/utils expinfo`          | Displays experience level information.                                     |
 | `/utils inventory info`   | Lists items in your inventory by quantity (descending).                     |
