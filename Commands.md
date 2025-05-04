@@ -42,6 +42,7 @@ This page lists all available commands, including their functions and arguments.
 | `/utils expinfo`          | Displays experience level information.                                     |
 | `/utils inventory info`   | Lists items in your inventory by quantity (descending).                     |
 | `/utils jobblocks`        | Lists all villager profession blocks and their matching jobs.              |
+| `/utils overlay`          | Toggles the main information overlay.                                     |
 | `/utils pickupnotifier`   | Toggles notifications for item pickups and drops.                          |
 | `/utils statistics`       | Displays session stats in the pause menu (Singleplayer only).               |
 
@@ -83,6 +84,7 @@ This page lists all available commands, including their functions and arguments.
 |---------|-------------|-------|
 |🔄️ Hotbar Cycling | Changes the active row of the inventory. | Keybind(s) |
 |🥈 Secondary Hotbar Keybinds | A second set of hotkeys for the hotbar. | Keybind(s) |
+|🌎 World Icon Updater | Take a screenshot that is saved as the world icon. | Keybind |
 |🔎 Zoom  | Zooms in the camera. | Keybind |
 
 ---
